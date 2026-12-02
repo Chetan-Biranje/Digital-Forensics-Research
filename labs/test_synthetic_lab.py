@@ -4,6 +4,7 @@ import json
 import unittest
 from datetime import datetime, timezone
 
+
 def timeline(events):
     raw = json.dumps(events, sort_keys=True, separators=(",", ":")).encode()
     rows = []
